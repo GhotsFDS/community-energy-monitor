@@ -1,0 +1,127 @@
+[
+  {
+    "id": "dev_000000000001",
+    "deviceId": "cem-simulator",
+    "name": "模拟演示设备",
+    "mac": "00:00:00:00:00:01",
+    "ip": "127.0.0.1",
+    "model": "ATM90E32AS_MAIN",
+    "firmware": "unknown",
+    "board": "esp32dev",
+    "status": "offline",
+    "lastSeen": "2026-04-10T13:04:05.403Z",
+    "wifiRssi": 0,
+    "freeHeap": 0,
+    "uptime": 0,
+    "location": "",
+    "tags": [],
+    "networkGroupId": null,
+    "channels": [],
+    "configured": true,
+    "createdAt": "2026-04-10T13:04:05.403Z",
+    "updatedAt": "2026-04-10T13:04:05.403Z"
+  },
+  {
+    "id": "dev_b4bfe9106860",
+    "deviceId": "energy-meter-12x",
+    "name": "Energy Meter 12x",
+    "mac": "B4:BF:E9:10:68:60",
+    "ip": "192.168.5.234",
+    "model": "ATM90E32AS_MAIN",
+    "firmware": "esphome",
+    "board": "esp32dev",
+    "status": "offline",
+    "lastSeen": "2026-04-10T17:06:15.457Z",
+    "wifiRssi": -49,
+    "freeHeap": 94948,
+    "uptime": 361,
+    "location": "",
+    "tags": [],
+    "networkGroupId": null,
+    "channels": [
+      {
+        "index": 0,
+        "label": "通道1",
+        "circuitType": "other",
+        "ratedPower": 1000,
+        "ctRatio": 100,
+        "phase": "single",
+        "enabled": true,
+        "location": ""
+      },
+      {
+        "index": 1,
+        "label": "通道2",
+        "circuitType": "other",
+        "ratedPower": 1000,
+        "ctRatio": 100,
+        "phase": "single",
+        "enabled": true,
+        "location": ""
+      },
+      {
+        "index": 2,
+        "label": "通道3",
+        "circuitType": "other",
+        "ratedPower": 1000,
+        "ctRatio": 100,
+        "phase": "single",
+        "enabled": true,
+        "location": ""
+      },
+      {
+        "index": 3,
+        "label": "通道4",
+        "circuitType": "other",
+        "ratedPower": 1000,
+        "ctRatio": 100,
+        "phase": "single",
+        "enabled": true,
+        "location": ""
+      },
+      {
+        "index": 4,
+        "label": "通道5",
+        "circuitType": "other",
+        "ratedPower": 1000,
+        "ctRatio": 100,
+        "phase": "single",
+        "enabled": true,
+        "location": ""
+      },
+      {
+        "index": 5,
+        "label": "通道6",
+        "circuitType": "other",
+        "ratedPower": 1000,
+        "ctRatio": 100,
+        "phase": "single",
+        "enabled": true,
+        "location": ""
+      },
+      {
+        "index": 6,
+        "label": "通道7",
+        "circuitType": "other",
+        "ratedPower": 1000,
+        "ctRatio": 100,
+        "phase": "single",
+        "enabled": true,
+        "location": ""
+      },
+      {
+        "index": 7,
+        "label": "通道8",
+        "circuitType": "other",
+        "ratedPower": 1000,
+        "ctRatio": 100,
+        "phase": "single",
+        "enabled": true,
+        "location": ""
+      }
+    ],
+    "configured": true,
+    "createdAt": "2026-04-10T17:04:38.818Z",
+    "updatedAt": "2026-04-10T17:06:45.458Z"
+  }
+]

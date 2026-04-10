@@ -1,0 +1,49 @@
+[
+  {
+    "id": "net_area_main",
+    "name": "社区主网络",
+    "parentId": null,
+    "level": "area",
+    "description": "社区用电监测总网络",
+    "deviceIds": [],
+    "color": "#E74C3C",
+    "createdAt": "2026-03-21T12:40:30.811Z",
+    "updatedAt": "2026-03-21T12:40:30.811Z"
+  },
+  {
+    "id": "net_bldg_1",
+    "name": "1号楼",
+    "parentId": "net_area_main",
+    "level": "building",
+    "description": "1号楼用电监测",
+    "deviceIds": [
+      "dev_000000000001",
+      "dev_b4bfe9106860"
+    ],
+    "color": "#3498DB",
+    "createdAt": "2026-03-21T12:40:30.811Z",
+    "updatedAt": "2026-04-08T11:56:42.734Z"
+  },
+  {
+    "id": "net_bldg_2",
+    "name": "2号楼",
+    "parentId": "net_area_main",
+    "level": "building",
+    "description": "2号楼用电监测",
+    "deviceIds": [],
+    "color": "#2ECC71",
+    "createdAt": "2026-03-21T12:40:30.811Z",
+    "updatedAt": "2026-03-21T12:40:30.811Z"
+  },
+  {
+    "id": "net_public",
+    "name": "公共区域",
+    "parentId": "net_area_main",
+    "level": "custom",
+    "description": "公共设施用电",
+    "deviceIds": [],
+    "color": "#F39C12",
+    "createdAt": "2026-03-21T12:40:30.811Z",
+    "updatedAt": "2026-03-21T12:40:30.811Z"
+  }
+]

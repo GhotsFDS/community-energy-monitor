@@ -1,0 +1,25 @@
+module.exports = {
+  apps: [{
+    name: 'cem-server',
+    script: './packages/server/src/index.ts',
+    interpreter: 'npx',
+    interpreter_args: 'tsx',
+    cwd: '/home/fusha/thesis/community-energy-monitor',
+    env: {
+      NODE_ENV: 'production',
+      PORT: 3000,
+      DATA_SOURCE: 'influxdb',
+      INFLUX_HOST: 'localhost',
+      INFLUX_PORT: 8086,
+      INFLUX_DATABASE: 'homeassistant',
+      INFLUX_USERNAME: 'homeassistant',
+      INFLUX_PASSWORD: 'energy_monitor_2025',
+      REALTIME_INTERVAL: 2000,
+    },
+    watch: false,
+    max_memory_restart: '256M',
+    log_date_format: 'YYYY-MM-DD HH:mm:ss',
+    error_file: '/var/log/cem/error.log',
+    out_file: '/var/log/cem/out.log',
+  }],
+}
